@@ -1,0 +1,15 @@
+ruta-norte/
+├── AGENTS.md
+├── data/
+│   ├── bikes.json
+│   └── loans.json
+├── loans.py
+├── main.py
+├── messages.py
+├── models.py
+├── prices.py
+├── pyproject.toml
+├── report.py
+├── storage.py
+└── tests/
+    └── test_loans.py
