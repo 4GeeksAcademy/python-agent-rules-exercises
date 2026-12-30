@@ -1,0 +1,36 @@
+{
+  "language": "python3",
+  "slug": "python-agent-rules-exercises",
+  "title": {
+    "us": "Agent Rules That Come from the Code",
+    "es": "Reglas para agentes que salen del código"
+  },
+  "description": {
+    "us": "8 auto-graded exercises to write rules for a coding agent: find practices in the code, keep only the rules that can be checked, and apply them to a change.",
+    "es": "8 ejercicios autocorregidos para escribir reglas para un agente: encontrar prácticas en el código, quedarse con las reglas comprobables y aplicarlas a un cambio."
+  },
+  "repository": "https://github.com/4GeeksAcademy/python-agent-rules-exercises",
+  "preview": "https://raw.githubusercontent.com/4GeeksAcademy/python-agent-rules-exercises/main/preview.png",
+  "difficulty": "INTERMEDIATE",
+  "duration": 3,
+  "projectType": "exercise",
+  "grading": "isolated",
+  "localhostOnly": false,
+  "gitpod": true,
+  "technologies": [
+    "python",
+    "ai-agents"
+  ],
+  "bugsLink": "https://github.com/4GeeksAcademy/python-agent-rules-exercises/issues/new",
+  "delivery": {
+    "instructions": "",
+    "formats": [
+      "url"
+    ],
+    "regex": ""
+  },
+  "editor": {
+    "agent": "vscode",
+    "version": "5.0"
+  }
+}
